@@ -1,10 +1,12 @@
 {
   "version": "4.10.2",
-  "released_at": "2026-12-25T18:22:18Z",
-  "notes": "Post-splash auto-update modal, SHA-256 verified WinHTTP self-updater, Settings card height & OTA wrap polish.",
+  "released_at": "2026-12-25T18:32:14Z",
+  "notes": "Post-splash auto-update modal, SHA-256 verified WinHTTP self-updater (exe + sv_global_p2p.dll), Settings card height & OTA wrap polish.",
   "desktop_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases/releases/download/v4.10.2/SecureVault-LAN.exe",
-  "desktop_sha256": "974376a6d47b3543a2d985d7b832ce013b688ef74d3142e9073b044f955eefc6",
+  "desktop_sha256": "61d1ed8d7d37c71d4b6dd07ca14dce3501ee9da4f223e7049266205a2c4970da",
   "mobile_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases/releases/download/v4.10.2/app-release.apk",
   "mobile_sha256": "bc3dc077da5595b018b15a32de459a49a3e2e71f70ad9a1fbaf132ba402d46e3",
-  "signature_hex": "5333735338759B42425A5DD037D7A80E2F9DE772484CE7D1041CC5BE97CB084DD26BF6B9AA4D30B545549B09B649D3702C8B54541283F89E4AD5B8BB0B93110D"
+  "desktop_dll_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases/releases/download/v4.10.2/sv_global_p2p.dll",
+  "desktop_dll_sha256": "200d9710945a6ae99fc6ecc71bf6d6422fb737d0646dc9140a150b91737c56fb",
+  "signature_hex": "B6A61C559EA9869F5E34B7272E591700BE4EE8CEA05E70778E8088A8575F45BF611547FEEBDBBF9991CF2232307013904EEF4F412EA952F35E45E724BDE46AE2"
 }
