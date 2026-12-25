@@ -1,0 +1,10 @@
+{
+  "version": "4.10.1",
+  "released_at": "2026-12-25T18:05:18Z",
+  "notes": "3D Vault Mesh Splash, UI/UX Polish, Sidebar & Chat fixes, TCP 443 Probe, and Signed OTA Checker",
+  "desktop_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases/releases/download/v4.10.1/SecureVault-LAN.exe",
+  "desktop_sha256": "75aa4897b286591a8f221f62cf56f4a5dfdfaaad82e1106d3382dd999a117c2b",
+  "mobile_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases/releases/download/v4.10.1/app-release.apk",
+  "mobile_sha256": "4b44b3f07c4eac35e3260507da55bc29ed712cae61f964b7d085e65d0eb6abde",
+  "signature_hex": "7B429D8D08E61F754360C1A0EE47D9ACDC561CCB3FDFD16C29DD28CC5E17BBE9E534B59FA18AB040AE313142575F05C4B8EB66CA4DAB3291D73D26365CDC4DB5"
+}
