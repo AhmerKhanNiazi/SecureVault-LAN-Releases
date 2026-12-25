@@ -1,7 +1,7 @@
 {
   "version": "4.10.4",
-  "released_at": "2026-12-25T19:00:08Z",
-  "notes": "Cinema-grade 3D Vault crystal splash (Desktop + Mobile), ECDSA P-256 verified OTA modal polish, per-file progress, platform-specific versions & SHA-256 copy.",
+  "released_at": "2026-12-25T19:35:00Z",
+  "notes": "Cinema-grade 3D Vault crystal splash (Windows + Android + Linux), ECDSA P-256 verified OTA updater (exe + dll), and native Linux Desktop (.AppImage & .deb).",
   "desktop_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases/releases/download/v4.10.4/SecureVault-LAN.exe",
   "desktop_sha256": "416eccd6c06b3ad50377433a7f687d066ee480e557ecfcae7e83b348e17e8d69",
   "mobile_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases/releases/download/v4.10.4/app-release.apk",
@@ -10,5 +10,8 @@
   "desktop_dll_sha256": "200d9710945a6ae99fc6ecc71bf6d6422fb737d0646dc9140a150b91737c56fb",
   "desktop_version": "4.10.4",
   "mobile_version": "4.10.4",
-  "signature_hex": "3147F2D83AD76D9FCA189CA7502687393B3064DDB5F8F89C30B97588E8C087D46267678D09A279E6C4BF12D6D9054904BE95D1C9310FE54BCF0A5218B472EA93"
+  "linux_version": "4.10.4",
+  "linux_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases/releases/download/v4.10.4/SecureVault-LAN-x86_64.AppImage",
+  "linux_sha256": "40d233a5c728484574ee86cbe0e5df8bd16870c89bdafccad66bd21c896ad14a",
+  "signature_hex": "9058C32F8ED03C823317443564C3EABF45F2801BABE37E1F13B84C9120BB1E6BACC8085ADBE08A397509D388532AAAE106C4902DA06A0CFCDB360BFD750B8AF8"
 }
